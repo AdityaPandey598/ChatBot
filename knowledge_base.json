@@ -1,0 +1,21 @@
+{
+  "pricing_and_features": {
+    "basic_plan": {
+      "price": "$15/month",
+      "video_limit": "10 videos/month",
+      "resolution": "720p"
+    },
+    "pro_plan": {
+      "price": "$49/month",
+      "video_limit": "Unlimited videos",
+      "resolution": "4K",
+      "features": [
+        "AI captions"
+      ]
+    }
+  },
+  "company_policies": {
+    "refunds": "No refunds after 7 days",
+    "support": "24/7 support available only on Pro plan"
+  }
+}
